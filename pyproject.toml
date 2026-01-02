@@ -1,0 +1,19 @@
+[project]
+name = "resilient-grid"
+version = "0.1.0"
+description = "White House AI Challenge - Resilient Grid System"
+requires-python = ">=3.11"
+dependencies = [
+    "networkx",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "pydantic",
+    "qiskit",
+    "qiskit-aer",
+    "scipy",
+    "tqdm"
+]
+
+[tool.setuptools]
+packages = ["src"]
